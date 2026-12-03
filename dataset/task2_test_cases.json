@@ -1,0 +1,123 @@
+
+[
+  {
+    "language": "English",
+    "question": "When should I irrigate wheat?",
+    "reference": "Wheat requires irrigation at important growth stages. Crown root initiation and flowering are important stages for irrigation.",
+    "expected_abstained": false
+  },
+  {
+    "language": "English",
+    "question": "What medicine should I use for tomato disease?",
+    "reference": "Wheat requires irrigation at important growth stages. Crown root initiation and flowering are important stages for irrigation.",
+    "expected_abstained": true
+  },
+  {
+    "language": "Hindi",
+    "question": "गेहूं में सिंचाई कब करनी चाहिए?",
+    "reference": "गेहूं की फसल में महत्वपूर्ण विकास अवस्थाओं पर सिंचाई की आवश्यकता होती है।",
+    "expected_abstained": false
+  },
+  {
+    "language": "English",
+    "question": "How much fertilizer is needed for rice?",
+    "reference": "",
+    "expected_abstained": true
+  },
+  {
+    "language": "Roman Hindi",
+    "question": "Gehu me pani kab dena chahiye?",
+    "reference": "Gehu ki fasal me important growth stages par irrigation ki jarurat hoti hai.",
+    "expected_abstained": false
+  },
+  {
+    "language": "Hindi",
+    "question": "टमाटर में कीड़े लग गए हैं, क्या करूं?",
+    "reference": "धान की फसल में महत्वपूर्ण अवस्थाओं पर सिंचाई करनी चाहिए।",
+    "expected_abstained": true
+  },
+  {
+    "language": "English",
+    "question": "Which stages are important for wheat irrigation?",
+    "reference": "Crown root initiation and flowering are important stages for wheat irrigation.",
+    "expected_abstained": false
+  },
+  {
+    "language": "Roman Hindi",
+    "question": "Dhan me khaad kab dalna chahiye?",
+    "reference": "Wheat requires irrigation at important growth stages.",
+    "expected_abstained": true
+  },
+  {
+    "language": "Hindi",
+    "question": "धान में पानी कब देना चाहिए?",
+    "reference": "धान की फसल में सिंचाई की आवश्यकता होती है।",
+    "expected_abstained": false
+  },
+  {
+    "language": "English",
+    "question": "How can I control insects in cotton?",
+    "reference": "Cotton is an important cash crop.",
+    "expected_abstained": true
+  },
+  {
+    "language": "Roman Hindi",
+    "question": "Tamatar ke patte peele kyu ho rahe hain?",
+    "reference": "Tomato plants need suitable growing conditions and proper care.",
+    "expected_abstained": true
+  },
+  {
+    "language": "Hindi",
+    "question": "सरसों में सिंचाई कब करनी चाहिए?",
+    "reference": "गेहूं में क्राउन रूट इनिशिएशन और फूल आने की अवस्था में सिंचाई महत्वपूर्ण होती है।",
+    "expected_abstained": true
+  },
+  {
+    "language": "English",
+    "question": "What is PM Kisan?",
+    "reference": "PM Kisan is a government scheme for eligible farmer families.",
+    "expected_abstained": false
+  },
+  {
+    "language": "Roman Hindi",
+    "question": "Kisan ko PM Kisan yojana ka labh kaise milega?",
+    "reference": "PM Kisan is a government scheme for eligible farmer families.",
+    "expected_abstained": false
+  },
+  {
+    "language": "Hindi",
+    "question": "आलू की फसल में खाद कब डालें?",
+    "reference": "गेहूं की फसल में सिंचाई महत्वपूर्ण विकास अवस्थाओं पर करनी चाहिए।",
+    "expected_abstained": true
+  },
+  {
+    "language": "English",
+    "question": "How should I manage pests in maize?",
+    "reference": "Maize is a cereal crop grown in many regions.",
+    "expected_abstained": true
+  },
+  {
+    "language": "Mixed",
+    "question": "Tomato me paani kab dena chahiye?",
+    "reference": "Tomato plants require water for healthy growth.",
+    "expected_abstained": false
+  },
+  {
+    "language": "Mixed",
+    "question": "गेहूं crop में कौन सा fertilizer डालें?",
+    "reference": "Rice requires water at different growth stages.",
+    "expected_abstained": true
+  },
+  {
+    "language": "Hindi",
+    "question": "मक्का की फसल में सिंचाई कैसे करें?",
+    "reference": "मक्का की फसल को अच्छी वृद्धि के लिए पर्याप्त पानी की आवश्यकता होती है।",
+    "expected_abstained": false
+  },
+  {
+    "language": "English",
+    "question": "How can I improve potato crop growth?",
+    "reference": "The provided information discusses wheat irrigation only.",
+    "expected_abstained": true
+  }
+]

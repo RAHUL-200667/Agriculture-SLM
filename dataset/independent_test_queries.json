@@ -1,0 +1,143 @@
+
+[
+  {
+    "question": "sarson ke patton par spots hain",
+    "crop": "mustard",
+    "category": "crop_disease",
+    "entity": "spots",
+    "language": "roman_hindi"
+  },
+  {
+    "question": "makka me sundi ka attack hai",
+    "crop": "maize",
+    "category": "pest_management",
+    "entity": "sundi",
+    "language": "roman_hindi"
+  },
+  {
+    "question": "tamatar me pani dena hai",
+    "crop": "tomato",
+    "category": "irrigation",
+    "entity": "pani",
+    "language": "roman_hindi"
+  },
+  {
+    "question": "kapas me khad chahiye",
+    "crop": "cotton",
+    "category": "fertilizer",
+    "entity": "khad",
+    "language": "roman_hindi"
+  },
+  {
+    "question": "dhan me pm kisan yojana ka labh chahiye",
+    "crop": "rice",
+    "category": "government_scheme",
+    "entity": "unknown",
+    "language": "roman_hindi"
+  },
+  {
+    "question": "गेहूं में पानी की कमी है",
+    "crop": "wheat",
+    "category": "irrigation",
+    "entity": "पानी",
+    "language": "hindi"
+  },
+  {
+    "question": "आलू में कीड़े दिखाई दे रहे हैं",
+    "crop": "potato",
+    "category": "pest_management",
+    "entity": "कीड़े",
+    "language": "hindi"
+  },
+  {
+    "question": "मक्का में यूरिया डालना है",
+    "crop": "maize",
+    "category": "fertilizer",
+    "entity": "यूरिया",
+    "language": "hindi"
+  },
+  {
+    "question": "कपास के पत्ते पीले हो रहे हैं",
+    "crop": "cotton",
+    "category": "crop_disease",
+    "entity": "unknown",
+    "language": "hindi"
+  },
+  {
+    "question": "टमाटर में spots हैं",
+    "crop": "tomato",
+    "category": "crop_disease",
+    "entity": "spots",
+    "language": "hindi"
+  },
+  {
+    "question": "Wheat needs irrigation water",
+    "crop": "wheat",
+    "category": "irrigation",
+    "entity": "water",
+    "language": "english"
+  },
+  {
+    "question": "Rice has insect pests",
+    "crop": "rice",
+    "category": "pest_management",
+    "entity": "insect",
+    "language": "english"
+  },
+  {
+    "question": "Maize requires urea",
+    "crop": "maize",
+    "category": "fertilizer",
+    "entity": "urea",
+    "language": "english"
+  },
+  {
+    "question": "Potato leaves show spots",
+    "crop": "potato",
+    "category": "crop_disease",
+    "entity": "spots",
+    "language": "english"
+  },
+  {
+    "question": "Cotton farmers need subsidy scheme",
+    "crop": "cotton",
+    "category": "government_scheme",
+    "entity": "unknown",
+    "language": "english"
+  },
+  {
+    "question": "Wheat me पानी ki kami hai",
+    "crop": "wheat",
+    "category": "irrigation",
+    "entity": "पानी",
+    "language": "mixed"
+  },
+  {
+    "question": "Rice me insects ka attack hai",
+    "crop": "rice",
+    "category": "pest_management",
+    "entity": "insects",
+    "language": "mixed"
+  },
+  {
+    "question": "मक्का needs fertilizer",
+    "crop": "maize",
+    "category": "fertilizer",
+    "entity": "fertilizer",
+    "language": "mixed"
+  },
+  {
+    "question": "टमाटर me yellow leaves dikh rahe hain",
+    "crop": "tomato",
+    "category": "crop_disease",
+    "entity": "yellow leaves",
+    "language": "mixed"
+  },
+  {
+    "question": "Potato me कीट lag gaye",
+    "crop": "potato",
+    "category": "pest_management",
+    "entity": "कीट",
+    "language": "mixed"
+  }
+]
